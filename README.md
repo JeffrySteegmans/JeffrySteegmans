@@ -24,11 +24,6 @@ self-hosted home lab.
 - **Cloud & DevOps:** Azure, Docker, GitHub Actions
 - **Home Lab:** Home Assistant, ESPHome, Synology NAS, Raspberry Pi, Cloudflare Zero Trust
 
-### 📌 Featured
-
-- [**repo-name**](link): one line on what it does
-- [**blog post title**](link): one line on the takeaway
-
 ---
 
 💬 Happy to talk .NET architecture, AI-assisted development or home automation.
